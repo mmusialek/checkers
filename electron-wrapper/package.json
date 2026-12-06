@@ -40,11 +40,17 @@
       "ip-address": ">=10.7.4",
       "cross-spawn": "^7.1.2",
       "minimatch@9": "^11.0.8",
-      "minimatch@11": "^11.0.8"
+      "minimatch@11": "^11.0.8",
+      "@electron/asar": "^4.3.4",
+      "electron-installer-common>glob": "^14.0.7",
+      "temp>rimraf": "^6.1.4"
     },
     "onlyBuiltDependencies": [
       "electron",
       "electron-winstaller"
-    ]
+    ],
+    "patchedDependencies": {
+      "electron-installer-common@0.10.4": "patches/electron-installer-common@0.10.4.patch"
+    }
   }
 }

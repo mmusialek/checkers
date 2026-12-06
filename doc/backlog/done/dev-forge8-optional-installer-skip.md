@@ -1,7 +1,7 @@
 # [dev] Forge 8 lockfile marks installer chain optional; clean install skips @electron/asar@3 + glob@7.2.3
 
 - Team: dev
-- Status: resolved (2026-12-06) — fix applied, not yet committed
+- Status: done (2026-12-06) — fix applied, QA-verified, committed as 07a31c4
 - Created: 2026-12-06
 - Source: QA re-verification of sec-deps-20261206 (`doc/ai_doc/records/qa-report-sec-deps-20261206.md`)
 
